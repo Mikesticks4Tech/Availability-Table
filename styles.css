@@ -1,0 +1,64 @@
+:root {
+  --color0: lightblue;
+  --color1: pink;
+  --color2: yellow;
+  --color3: green;
+  --color4: gray;
+  --color5: brown;
+}
+
+/* Table layout */
+.availability-table {
+  border-collapse: collapse;
+  margin: 40px auto;
+}
+
+.availability-table th,
+.availability-table td {
+  width: 80px;
+  height: 50px;
+  border: 1px solid black;
+}
+
+/* Time headers */
+.time {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+
+/* Availability colors */
+.available-0 {
+  background-color: var(--color0);
+}
+.available-1 {
+  background-color: var(--color1);
+}
+.available-2 {
+  background-color: var(--color2);
+}
+.available-3 {
+  background-color: var(--color3);
+}
+.available-4 {
+  background-color: var(--color4);
+}
+.available-5 {
+  background-color: var(--color5);
+}
+
+/* Row styles */
+.sharp td {
+  border-bottom: 3px solid black;
+}
+
+.half td {
+  border-bottom: 2px dashed black;
+}
+
+/* Legend */
+#legend {
+  width: 320px;
+  margin: 20px auto;
+  text-align: center;
+  font-size: 14px;
+}
